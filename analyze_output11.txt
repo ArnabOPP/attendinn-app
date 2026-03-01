@@ -1,0 +1,69 @@
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 91.0.0 (96.0.0 available)
+  analyzer 8.4.1 (10.2.0 available)
+  characters 1.4.0 (1.4.1 available)
+  matcher 0.12.17 (0.12.18 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.17.0 (1.18.1 available)
+  test 1.26.3 (1.29.0 available)
+  test_api 0.7.7 (0.7.9 available)
+  test_core 0.6.12 (0.6.15 available)
+  win32 5.15.0 (6.0.0 available)
+  win32_registry 2.1.0 (3.0.1 available)
+Got dependencies!
+11 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing attendinn...                                          
+
+   info - Parameter 'key' could be a super parameter - lib\main.dart:30:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\screens\ai_study_helper_screen.dart:18:9 - use_super_parameters
+   info - Invalid use of a private type in a public API - lib\screens\ai_study_helper_screen.dart:21:3 - library_private_types_in_public_api
+   info - The private field _speech could be 'final' - lib\screens\ai_study_helper_screen.dart:29:20 - prefer_final_fields
+   info - The private field _audioPlayer could be 'final' - lib\screens\ai_study_helper_screen.dart:30:15 - prefer_final_fields
+   info - Don't use 'BuildContext's across async gaps - lib\screens\ai_study_helper_screen.dart:166:42 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\screens\ai_study_helper_screen.dart:178:43 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_study_helper_screen.dart:220:71 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_study_helper_screen.dart:247:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\ai_study_helper_screen.dart:282:59 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter - lib\screens\assignment_detail_screen.dart:13:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\assignment_detail_screen.dart:133:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\assignment_detail_screen.dart:260:62 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter - lib\screens\assignments_list_screen.dart:9:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\screens\attendance_screen.dart:4:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\screens\home_screen.dart:4:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\screens\home_screen.dart:16:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\screens\login_screen.dart:9:9 - use_super_parameters
+   info - Invalid use of a private type in a public API - lib\screens\login_screen.dart:12:3 - library_private_types_in_public_api
+   info - Parameter 'key' could be a super parameter - lib\screens\notice_detail_screen.dart:9:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\notice_detail_screen.dart:38:59 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\screens\notice_detail_screen.dart:109:58 - use_build_context_synchronously
+   info - Parameter 'key' could be a super parameter - lib\screens\notices_list_screen.dart:9:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\notices_list_screen.dart:48:65 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter - lib\screens\onboarding_screen.dart:7:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\screens\student_dashboard.dart:16:9 - use_super_parameters
+   info - 'desiredAccuracy' is deprecated and shouldn't be used. use settings parameter with AndroidSettings, AppleSettings, WebSettings, or LocationSettings - lib\screens\student_dashboard.dart:95:48 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\screens\student_dashboard.dart:150:52 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\student_dashboard.dart:250:84 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\student_dashboard.dart:257:149 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\student_dashboard.dart:300:84 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\student_dashboard.dart:307:146 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\student_dashboard.dart:351:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\student_dashboard.dart:380:57 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\student_dashboard.dart:445:17 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\student_dashboard.dart:462:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\student_dashboard.dart:479:35 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter - lib\screens\teacher_dashboard.dart:12:9 - use_super_parameters
+   info - Don't use 'BuildContext's across async gaps - lib\screens\teacher_dashboard.dart:73:52 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\teacher_dashboard.dart:297:17 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\teacher_dashboard.dart:320:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\teacher_dashboard.dart:322:59 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\teacher_dashboard.dart:331:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\teacher_dashboard.dart:410:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\teacher_dashboard.dart:412:59 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\teacher_dashboard.dart:492:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\teacher_dashboard.dart:494:59 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\services\auth_service.dart:124:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\auth_service.dart:136:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\auth_service.dart:139:7 - avoid_print
+
